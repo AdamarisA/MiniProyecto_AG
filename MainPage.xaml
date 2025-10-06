@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniProyecto_AG.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30,0" Spacing="25">
+
+
+            <Entry x:Name="Pantalla"
+              FontSize="40"
+              HorizontalOptions="Fill"
+             HorizontalTextAlignment="End"
+              IsReadOnly="True"
+             Placeholder="0" />
+
+
+            <Grid RowDefinitions="*,*,*,*,*,*" ColumnDefinitions="*,*,*,*" Padding="10" RowSpacing="10" ColumnSpacing="10">
+                <Button Text="AC" Grid.Column="0" Clicked="BorrarTodo_Clicked" BackgroundColor="Red"/>
+                <Button Text="⌫" Grid.Column="1" Clicked="BorrarUltimo_Clicked"/>
+                <Button Text="%" Grid.Column="2" Clicked="Operador_Clicked"/>
+                <Button Text="/" Grid.Column="3" Clicked="Operador_Clicked"/>
+            </Grid>
+
+            <Grid RowDefinitions="*,*,*,*,*,*" ColumnDefinitions="*,*,*,*" Padding="10" RowSpacing="10" ColumnSpacing="10">
+                <Button Text="1" Grid.Column="0" Clicked="Numero_Clicked"/>
+                <Button Text="2" Grid.Column="1" Clicked="Numero_Clicked"/>
+                <Button Text="3" Grid.Column="2" Clicked="Numero_Clicked"/>
+                <Button Text="*" Grid.Column="3" Clicked="Operador_Clicked"/>
+            </Grid>
+
+            <Grid RowDefinitions="*,*,*,*,*,*" ColumnDefinitions="*,*,*,*" Padding="10" RowSpacing="10" ColumnSpacing="10">
+              <Button Text="4" Grid.Column="0" Clicked="Numero_Clicked"/>
+              <Button Text="5" Grid.Column="1" Clicked="Numero_Clicked"/>
+              <Button Text="6" Grid.Column="2" Clicked="Numero_Clicked"/>
+              <Button Text="-" Grid.Column="3" Clicked="Operador_Clicked"/>
+            </Grid>
+
+
+            <Grid RowDefinitions="*,*,*,*,*,*" ColumnDefinitions="*,*,*,*" Padding="10" RowSpacing="10" ColumnSpacing="10">
+              <Button Text="7" Grid.Column="0" Clicked="Numero_Clicked"/>
+              <Button Text="8" Grid.Column="1" Clicked="Numero_Clicked"/>
+              <Button Text="9" Grid.Column="2" Clicked="Numero_Clicked"/>
+              <Button Text="+" Grid.Column="3" Clicked="Operador_Clicked"/>
+            </Grid>
+
+            <Grid RowDefinitions="*,*,*,*,*,*" ColumnDefinitions="*,*,*,*" Padding="10" RowSpacing="10" ColumnSpacing="10">
+              <Button Text="0" Grid.Column="0" Grid.ColumnSpan="2" Clicked="Numero_Clicked"/>
+              <Button Text="." Grid.Column="2" Clicked="Punto_Clicked"/>
+              <Button Text="=" Grid.Column="3" Clicked="Igual_Clicked" BackgroundColor="#F89DDA"/>
+            </Grid>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
