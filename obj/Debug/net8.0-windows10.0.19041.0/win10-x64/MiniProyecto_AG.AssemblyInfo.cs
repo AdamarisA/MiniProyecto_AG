@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniProyecto_AG")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+1f40d2fa1bd9d1fd481ef21da16a75e9e7686744")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniProyecto_AG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniProyecto_AG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
